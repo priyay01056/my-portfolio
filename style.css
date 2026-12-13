@@ -360,10 +360,10 @@ footer {
     flex-wrap: wrap;
 }
 
-.project-links a {
-    text-decoration: none;
-    background-color: #8A9A7B;
-    color: #FFFFFF;
+.project-card .project-links a {
+   text-decoration: none !important;
+    background-color: #8A9A7B !important;
+    color: #FFFFFF !important;
     padding: 10px 20px;
     border-radius: 25px;
     font-size: 14px;
