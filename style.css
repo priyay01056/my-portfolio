@@ -349,3 +349,29 @@ footer {
         font-size: 1rem;
     }
 }
+
+
+/* PROJECT LINKS */
+
+.project-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.project-links a {
+    text-decoration: none;
+    background-color: #8A9A7B;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.project-links a:hover {
+    background-color: #344638;
+    transform: translateY(-3px);
+}
