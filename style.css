@@ -409,3 +409,13 @@ footer {
     margin: 0 auto 25px;
     border: 4px solid #DCE5D5;
 }
+/* PROJECT IMAGES */
+
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin: 15px 0;
+    display: block;
+}
